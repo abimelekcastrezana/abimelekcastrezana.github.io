@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const telefono = '524622222741';
+const mensaje = encodeURIComponent('Hola, Abimelek. Me interesan las clases.\n\nMateria o examen: \nMi nivel actual: \nPresencial o en línea: \nHorarios que me acomodan: ');
+const whatsapp = `https://wa.me/${telefono}?text=${mensaje}`;
+---
+
+<BaseLayout title="Clases y mentoría — Abimelek Castrezana">
+  <h1>Clases y mentoría</h1>
+  <p>
+    Soy ingeniero en Mecatrónica (Universidad de Guanajuato, con honores) y desarrollador Full Stack. Doy clases
+    de ciencias y programación en español, de forma presencial y con opción en línea.
+  </p>
+
+  <h2>Qué enseño</h2>
+  <div class="proyectos-grid">
+    <div class="proyecto-card">
+      <h3>Física, Química y Matemáticas</h3>
+      <p>Para entender un tema que se atora, regularizarte o ir a tu ritmo. Bachillerato y primeros semestres de universidad.</p>
+    </div>
+    <div class="proyecto-card">
+      <h3>Preparación de exámenes</h3>
+      <p>Parciales, finales, extraordinarios o admisión, con temario por sesiones y simulacros con la explicación de cada respuesta.</p>
+    </div>
+    <div class="proyecto-card">
+      <h3>Programación y mentoría</h3>
+      <p>
+        JavaScript, TypeScript, Node.js, React, Git, Docker y agentes de IA. Desde las bases, o sesiones 1 a 1 para
+        destrabar tu proyecto. Construyo y opero mi propio producto
+        (<a href="https://tiendatap.com" target="_blank" rel="noopener noreferrer">TiendaTap</a>) y acompaño a
+        practicantes universitarios.
+      </p>
+    </div>
+  </div>
+
+  <h2>Lo que dicen</h2>
+  <blockquote class="proyecto-card">
+    <p>“Súper recomendado. Muy dinámicas las clases. Enseña muy bien, es muy amable, da la confianza y encuentra la manera de personalizar la clase para ir a tu propio ritmo y método.”</p>
+    <footer style="border: none; padding: 0; margin: 0;">— Kali, preparación para el examen de admisión a Medicina (UG)</footer>
+  </blockquote>
+
+  <h2>Precio</h2>
+  <p><strong>$200 MXN por hora</strong> de clase.</p>
+
+  <h2>Contrátame</h2>
+  <p>Cuéntame qué materia o examen preparas y acordamos formato y horario.</p>
+  <p><a href={whatsapp} target="_blank" rel="noopener noreferrer">Escríbeme por WhatsApp →</a></p>
+</BaseLayout>
